@@ -1,80 +1,60 @@
 <div align="center">
 
-# Hi, I'm Andrés Quirós Rojas 👋
+# Andrés Quirós Rojas
 
-### Computer Engineering Student · Backend Development · Software Engineering · Machine Learning
+**Computer Engineering student at the Costa Rica Institute of Technology (TEC)**<br>
+Software and web development · Testing and CI/CD · Data and Machine Learning
 
-🇨🇷 Based in Costa Rica · 🎓 Tecnológico de Costa Rica  
-🚀 **Open to software engineering internships**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anquiro20.github.io/Mi_portafolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andres-quirós-b769a0366)
-[![Email](https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:quirosandres230@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-13453b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anquiro20.github.io/Mi_portafolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andresquirosrojas)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:quirosandres230@gmail.com)
 
 </div>
 
----
+## About
 
-## About Me
+I'm in the final stage of a Computer Engineering degree at TEC, with two courses and the professional internship remaining. I enjoy building software end to end: designing the data model, writing the backend and the interface, testing it and automating its delivery.
 
-I am a Computer Engineering student who enjoys turning complex problems into useful, maintainable software. My projects span **compiler construction, web applications, data analysis, embedded systems, and end-to-end machine learning pipelines**.
+My projects cover web applications, a compiler, Machine Learning and embedded systems. In team projects I work with user stories, one branch per feature and pull requests, and I use AI coding agents (Claude Code, GitHub Copilot) guided by `AGENTS.md` files and skills that define each project's standards.
 
-I am especially interested in backend development, software architecture, and problem-solving. I am currently looking for an internship where I can contribute to real products, learn from an experienced engineering team, and continue growing as a software engineer.
+I'm interested in internships in software development, web, data or cloud, and I'm open to other areas where I can contribute to a team and keep learning.
 
-## Featured Projects
+## Recent work
 
-| Project | What I Built | Tech Stack |
+**[Klass](https://klass-tec.vercel.app/)**: school management platform · team project · [repository](https://github.com/AnQuiro20/Sistema-Mep)
+- Next.js and TypeScript modular monolith with five domain modules; ESLint import rules keep each module behind its public contract.
+- PostgreSQL 17 with versioned migrations (node-pg-migrate), seed data and a schema integration test; local database with Docker Compose.
+- GitHub Actions on every pull request: formatting, linting, type checking, tests, build, dependency audit and secret scanning (gitleaks).
+
+**Veterinary clinic management system**: team course project · private repository
+- Multi-role web app (5 roles, 49 API endpoints) built with Next.js 16, React 19, TypeScript and Firebase.
+- Role-based Firestore security rules with custom claims to isolate each clinic's data.
+- Vitest unit tests and more than 100 Playwright end-to-end specs on desktop and mobile.
+
+## Other projects
+
+| Area | Project | Stack |
 |---|---|---|
-| [🐒 **MonkeyCompiler**](https://github.com/AnQuiro20/MonkeyCompiler) | An educational compiler with lexical, syntax, and semantic analysis; intermediate representation; a custom virtual machine; and a CIL backend. | C#, .NET, ANTLR4, Python |
-| [📊 **Student Performance ML**](https://github.com/AnQuiro20/students-performance-ml-dashboard) | An end-to-end ML pipeline with cross-validation, model comparison, SHAP explanations, an interactive dashboard, and PDF reports. | Python, Scikit-learn, SHAP, Streamlit |
-| [🐄 **FincaQR / GanadoPro**](https://github.com/AnQuiro20/FincaQR) | A livestock management system for animals, vaccinations, pregnancies, births, and operational statistics with cloud persistence. | JavaScript, HTML, CSS, Supabase |
-| [⏳ **Time is Money**](https://github.com/AnQuiro20/Time-is-Money-Prototipo) | A web app that converts expenses into work time, with budgets, visualizations, local persistence, and data backups. [Live demo](https://anquiro20.github.io/Time-is-Money-Prototipo/). | JavaScript, Canvas API, LocalStorage |
-| [💻 **Developer Portfolio**](https://github.com/AnQuiro20/Mi_portafolio) | A responsive, terminal-inspired website showcasing my projects, technical skills, and certifications. [Live site](https://anquiro20.github.io/Mi_portafolio/). | HTML, CSS, JavaScript |
-| [🔌 **Embedded Projects**](https://github.com/AnQuiro20/embedded-projects) | A collection of hands-on projects built with Arduino, ESP32, and nRF5340 microcontrollers. | C/C++, Arduino, ESP32, nRF5340 |
+| Compilers | [MonkeyCompiler](https://github.com/AnQuiro20/MonkeyCompiler): lexer and parser, symbol tables, type checking, a stack-based VM and a CIL backend | C#, .NET 8, ANTLR4 |
+| Machine Learning | [Students Performance](https://github.com/AnQuiro20/students-performance-ml-dashboard): regression models with cross-validation, SHAP explanations and a Streamlit dashboard | Python, scikit-learn, SHAP |
+| Data | [Online Shopping Dashboard](https://github.com/AnQuiro20/Dashboard-de-compras-online): spending analysis with filters, insights and CSV export | Python, Pandas, Plotly, Streamlit |
+| Web | [FincaQR](https://github.com/AnQuiro20/FincaQR): livestock management app | JavaScript, Supabase |
+| Web | [Time is Money](https://github.com/AnQuiro20/Time-is-Money-Prototipo): converts expenses into working time ([live](https://anquiro20.github.io/Time-is-Money-Prototipo/)) | JavaScript |
+| Embedded / IoT | [Embedded projects](https://github.com/AnQuiro20/embedded-projects): ESP32 web weather station, Arduino distance radar and nRF5340 exercises | C/C++ |
+| Web | [Portfolio](https://github.com/AnQuiro20/Mi_portafolio): static site in four languages ([live](https://anquiro20.github.io/Mi_portafolio/)) | Next.js, TypeScript |
 
-## Technical Toolkit
+## Tools I have used in projects
 
-<div align="center">
+**Languages:** TypeScript, JavaScript, Python, C#, Java, C++, SQL<br>
+**Web:** Next.js, React, Tailwind CSS, Redux Toolkit, REST APIs<br>
+**Data:** PostgreSQL, Supabase, Firebase / Firestore<br>
+**Testing and DevOps:** Vitest, Playwright, GitHub Actions, Docker, Git<br>
+**Data and ML:** scikit-learn, Pandas, SHAP, Streamlit, Plotly, TensorFlow (coursework)<br>
+**Hardware:** Arduino, ESP32
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=000)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Also
 
-</div>
-
-## What I Bring to a Team
-
-- Strong foundations in data structures, algorithms, and object-oriented programming.
-- Experience building web applications and REST services.
-- A focus on modular design, version control, and clear technical documentation.
-- Hands-on work with data analysis, model evaluation, and explainable AI.
-- Curiosity, ownership, and a genuine willingness to learn from feedback.
-
-## Beyond the Code
-
-- Built CNN models for medical image classification.
-- Developed a REST API for a small social networking application.
-- Collaborated in multicultural teams as an international volunteer at FISU 2024.
-- **Languages:** Spanish — Native · English — A2/B1 with technical reading proficiency.
-
----
-
-<div align="center">
-
-### Looking for an intern who enjoys learning and building?
-
-I am open to opportunities in **backend development, software engineering, and machine learning**.
-
-[Portfolio](https://anquiro20.github.io/Mi_portafolio/) · [LinkedIn](https://www.linkedin.com/in/andres-quirós-b769a0366) · [Email](mailto:quirosandres230@gmail.com)
-
-</div>
+- Certifications in Azure AI and Machine Learning, AWS for IT professionals, data analysis, Python for data science and practical cybersecurity.
+- K-LAB courses on medical image processing with deep learning and web services fundamentals.
+- Participant at COMPDES 2025 (Guatemala) and international volunteer at the FISU World University Cycling Championship 2024.
+- Languages: Spanish (native), English (A2/B1, comfortable reading technical documentation).
